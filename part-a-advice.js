@@ -1,9 +1,19 @@
-async function advice() { 
-    const response = await fetch('https://api.adviceslip.com/advice');
+// async function advice() { 
+//     const response = await fetch('https://api.adviceslip.com/advice');
+//     const data = await response.json();
+//     console.log(data.slip.advice);
+// }
+
+// advice()
+// advice()
+// advice()
+
+async function catFact() {
+    const response = await fetch('https://catfact.ninja/fact');
     const data = await response.json();
-    console.log(data.slip.advice);
+    console.log(data.fact);
 }
 
-advice()
-advice()
-advice()
+catFact();
+catFact();
+catFact();
